@@ -11,7 +11,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
+  height: 100%;
   gap: 0.5rem;
   font-family: 'Inter', sans-serif;
   color: #1a1c1c;
