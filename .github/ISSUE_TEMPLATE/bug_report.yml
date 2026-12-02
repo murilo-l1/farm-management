@@ -1,0 +1,33 @@
+name: Relatar bug
+description: Algo não funciona como deveria
+labels: [bug]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o problema e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Entre com a conta demo
+        2. Abra "Ciclos produtivos"
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: camada
+    attributes:
+      label: Onde ocorre?
+      options: [Frontend, API, Banco de dados, Deploy/Docker, Não sei]
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs ou capturas de tela
+      render: shell

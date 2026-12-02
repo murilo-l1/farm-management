@@ -1,0 +1,17 @@
+# Configuracao do profile "local" (ativado por padrao em application.properties).
+# Copie este arquivo para application-local.properties (ignorado pelo git):
+#   cp src/main/resources/application-local.properties.example src/main/resources/application-local.properties
+# Os valores abaixo servem APENAS para desenvolvimento local.
+
+# Banco do docker/docker-compose.yaml (credenciais em docker/.env.local)
+spring.datasource.url=jdbc:postgresql://localhost:15435/farmdb
+spring.datasource.username=farmadmin
+spring.datasource.password=farmpass
+
+# JWT: precisa ser Base64 valido. Para gerar outro: openssl rand -base64 64 | tr -d '\n'
+farm.jwt.token.secret=aUWwfC8UUedTRwOIDBYFCrheJfDYi5gadXnkviN7niNZNMF6GY4fAWywNdTsaveIyrEDo51O+8CtAwhTfr94aw==
+# ~6 meses, em segundos
+farm.jwt.token.expiration=15778800
+
+# Origens aceitas pelo CORS (o Vite roda em 8081)
+farm.cors.origins=http://localhost:8081,http://127.0.0.1:8081

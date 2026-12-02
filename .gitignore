@@ -1,5 +1,9 @@
 deploy/
+
+### Assistentes de IA (configuracoes pessoais) ###
 CLAUDE.md
+AGENTS.md
+.claude/
 claude-plans/
 
 HELP.md
@@ -46,6 +50,5 @@ application-local.properties
 frontend/node_modules/
 frontend/dist/
 frontend/.env*.local
-frontend/CLAUDE.MD
 ### Deploy ###
 .env

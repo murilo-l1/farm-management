@@ -1,0 +1,23 @@
+name: Sugerir funcionalidade
+description: Proponha uma melhoria ou um novo módulo
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qual problema do produtor isso resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta de solução
+      description: Como deveria funcionar? Se envolver mudança no banco de dados, descreva as entidades afetadas.
+    validations:
+      required: true
+  - type: checkboxes
+    id: roadmap
+    attributes:
+      label: Roadmap
+      options:
+        - label: Este item consta no roadmap do CONTRIBUTING.md (trabalhos futuros do TCC)
